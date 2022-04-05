@@ -16,11 +16,11 @@
 
 - [1 历史](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#历史)
 - [2 社会学](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#社会学)
-- [3 Leisure activities](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#Leisure_activities)
-- [4 Privacy](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#Privacy)
-- [5 See also](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#See_also)
-- [6 References](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#References)
-- [7 Further reading](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#Further_reading)
+- [3 休闲活动](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#休闲活动)
+- [4 隐私](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#隐私)
+- [5 参见](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#参见)
+- [6 参考文献](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#参考文献)
+- [7 延伸阅读](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#延伸阅读)
 
 ## 历史
 
@@ -28,9 +28,11 @@
 
 "The Life & Age of Woman - Stages of Woman's Life from the Cradle to the Grave", 1849
 
-在过去，在现代[技术](https://zh.wikipedia.org/wiki/技术)在很大程度上缓解工业化国家的经济[匮乏](https://zh.wikipedia.org/wiki/稀缺性)问题之前，大多数人花了很大一部分时间试图提供他们的基本生存需求，包括水、食物和对天气的保护。[[9\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Van_Loon-9) 为了自己和群体的利益，人类需要[生存技能](https://zh.wikipedia.org/wiki/生存技能)；食物需要收获，庇护所需要维护。[[10\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Gupta-10) 群体中几乎没有[隐私](https://zh.wikipedia.org/wiki/隐私)，人们根据自己的社会角色来识别彼此。[[11\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Barnard-11) [工作](https://zh.wikipedia.org/wiki/勞動經濟學)的分配是出于需要而不是个人选择。[[12\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-ERA-12)
+在工业化之前，由于经济[匮乏](https://zh.wikipedia.org/wiki/稀缺性)问题，大多数人需要花大量时间满足基本生存需求，包括水、食物以及免受恶劣天气的影响。[[9\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Van_Loon-9) 为了自己和群体的利益，人类需要掌握[生存技能](https://zh.wikipedia.org/wiki/生存技能)；收获粮食，维护家园。[[10\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Gupta-10) 在这样的群体之中，人们几乎没有[隐私](https://zh.wikipedia.org/wiki/隐私)，通过自己扮演的社会角色来辨别彼此。[[11\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Barnard-11) [工作](https://zh.wikipedia.org/wiki/勞動經濟學)的分配是出于需要而不是个人选择。[[12\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-ERA-12)
 
-此外，许多[原始文化](https://zh.wikipedia.org/wiki/原始文化)中的个人主要是在一个更大的社会整体中看待他们的[自我存在](https://zh.wikipedia.org/w/index.php?title=自我存在&action=edit&redlink=1)，而这个社会整体通常具有[神话](https://zh.wikipedia.org/wiki/神话)的基础，将个人与[宇宙](https://zh.wikipedia.org/wiki/宇宙_(系统))联系起来。[[13\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Percy-13) 在这样的文化中，人们不是通过他们的个人[选择](https://zh.wikipedia.org/wiki/選擇)来找到自己的身份——事实上，他们可能无法设想出一个纯粹的个人选择。这些人，如果被要求描述自己，就会说到他们所处的集体：[部落](https://zh.wikipedia.org/wiki/部落)、[教会](https://zh.wikipedia.org/wiki/教会)、[国家](https://zh.wikipedia.org/wiki/國族)。[[14\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-14) 即使在21世纪，生存问题在许多国家和社会中占主导地位。例如，非洲和亚洲大陆在很大程度上仍然陷于[贫困](https://zh.wikipedia.org/wiki/貧窮)和[第三世界](https://zh.wikipedia.org/wiki/第三世界)的状况，没有技术、安全的住所或可靠的食物来源。在这些地方，“个人生活”、“[自我实现](https://zh.wikipedia.org/wiki/自我實現)”、“个人成就”或“隐私”的概念往往是负担不起的奢侈品。[[15\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Maslow-15)
+此外，许多[原始文化](https://zh.wikipedia.org/wiki/原始文化)中，个人主要是从一个更大的社会整体的角度来看待他们的[自我存在](https://zh.wikipedia.org/w/index.php?title=自我存在&action=edit&redlink=1)，这个整体往往具有[神话](https://zh.wikipedia.org/wiki/神话)的基础，将个人与[宇宙](https://zh.wikipedia.org/wiki/宇宙_(系统))联系起来。[[13\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Percy-13) 
+
+在这样的文化中，人们不是通过他们的个人[选择](https://zh.wikipedia.org/wiki/選擇)来获得自己的身份认同——事实上，他们可能无法想象做出一个纯粹出于自身的选择。如果让这些人描述自己的话，他们就会提到所属的集体：[部落](https://zh.wikipedia.org/wiki/部落)、[教会](https://zh.wikipedia.org/wiki/教会)、[国家](https://zh.wikipedia.org/wiki/國族)。[[14\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-14) 即便到了21世纪，生存问题在许多国家和社会中仍然占主导地位。例如，非洲和亚洲大陆仍然有大范围陷于[贫困](https://zh.wikipedia.org/wiki/貧窮)和[第三世界](https://zh.wikipedia.org/wiki/第三世界)的状况，没有先进的技术、安全的住所和可靠的食物来源。在这些地方，“个人生活”、“[自我实现](https://zh.wikipedia.org/wiki/自我實現)”、“个人成就”或“隐私”的概念往往是负担不起的奢侈品。[[15\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Maslow-15)
 
 英国哲学家[约翰·洛克](https://zh.wikipedia.org/wiki/约翰·洛克)（1632-1704）是讨论[个人权利](https://zh.wikipedia.org/wiki/个人权利)概念的先驱者之一。在17世纪，他提倡个人对[生命](https://zh.wikipedia.org/wiki/生命權)、[自由](https://zh.wikipedia.org/wiki/自由)和[财产](https://zh.wikipedia.org/wiki/財產)的自然权利，并将追求幸福作为个人的目标之一。
 
@@ -38,68 +40,57 @@
 
 [![img](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Gamescom_2009_-_Wii_%285206%29.jpg/220px-Gamescom_2009_-_Wii_%285206%29.jpg)](https://zh.wikipedia.org/wiki/File:Gamescom_2009_-_Wii_(5206).jpg)
 
-People spending their leisure time playing [computer games](https://zh.wikipedia.org/wiki/电脑游戏).
+人们在闲暇时间玩[电脑游戏](https://zh.wikipedia.org/wiki/电脑游戏)。
 
 目前在西方理解的个人生活的概念，部分是现代西方社会的产物。特别是在[美国](https://zh.wikipedia.org/wiki/美国)，人们对隐私的重视程度很高。自殖民时期以来，评论家们就注意到美国人的[个人主义](https://zh.wikipedia.org/wiki/个人主义)和他们对[自我界定](https://zh.wikipedia.org/wiki/自主權)的追求。[[16\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-de_Tocqueville-16)[[17\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-17) 事实上，美国的《[独立宣言](https://zh.wikipedia.org/wiki/美國獨立宣言)》和《[宪法](https://zh.wikipedia.org/wiki/美国宪法)》明确地将[对幸福的追求](https://zh.wikipedia.org/wiki/生命權、自由權、追求幸福權)和[对隐私的预期](https://zh.wikipedia.org/wiki/隐私预期)提升到了[权利](https://zh.wikipedia.org/wiki/权利)的高度。
 
 乔治·拉科夫认为生命是“一个[旅程](https://zh.wikipedia.org/wiki/旅行)”的[隐喻](https://zh.wikipedia.org/wiki/隐喻)是“我们的文化”中值得注意的结构性想法。[[18\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-18) 对比中国传统中“[道](https://zh.wikipedia.org/wiki/道)”的概念。
 
-在现代，许多人都认为他们的个人生活与他们的工作是分开的。这种朝九晚五的范式将工作和娱乐视为截然不同；一个人要么在工作，要么不在工作，而且过渡是突然的。雇员有一定的时间必须工作，而在娱乐时间工作的情况很少。这可能反映了工作的持续专业化和对提高工作效率的要求，无论是在工作中还是在家里。常见的短语 "努力工作，努力玩耍 "说明了这种心态。然而，现在有一个日益增长的趋势，那就是更全面地生活，尽量减少工作和娱乐之间的这种僵硬的区分，以实现  "适当的 "工作和生活的平衡。
+在现代，许多人都认为他们的个人生活与他们的[工作](https://zh.wikipedia.org/wiki/工時規管)是分开的。[[19\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-19) 这种[朝九晚五](https://zh.wikipedia.org/wiki/工時規管)的模式认为工作和[娱乐](https://zh.wikipedia.org/wiki/休閒活動)是截然不同的；一个人要么在工作，要么不在工作，而且这种过渡是突然的。员工要在固定的时间工作，而下班时间仍然工作的情况比较少。这可能反映了工作的持续专业化和对提高工作效率的要求，无论是在工作中还是在家里。“努力工作，尽情玩耍”（work hard, play  hard）这个常见的短语就是这种心态的写照。不过，越来越多的人倾向于更加全面地生活，尽量减少工作和娱乐之间的这种僵化区别，以“适当地”平衡工作与生活。
 
-In modern times, many people have come to think of their personal lives as separate from their [work](https://zh.wikipedia.org/wiki/工時規管).[[19\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-19) This [9 to 5](https://zh.wikipedia.org/wiki/工時規管) paradigm regards work and [recreation](https://zh.wikipedia.org/wiki/休閒活動) as distinct; one is either on the job or not, and the transition is  abrupt. Employees have certain hours they are bound to work, and work  during recreational time is rare. This may reflect the continuing  specialisation of jobs and the demand for increased efficiency, both at  work and at home. The common phrase "Work hard, play hard" illustrates  this mindset. There is a growing trend, however, towards living more  holistically and minimising such rigid distinctions between work and  play, in order to achieve an "appropriate" [work–life balance](https://zh.wikipedia.org/w/index.php?title=Work–life_balance&action=edit&redlink=1).
+个人生活的概念也往往与个人的[穿着](https://zh.wikipedia.org/wiki/服装)、[饮食](https://zh.wikipedia.org/wiki/食物)、[学校教育和继续教育](https://zh.wikipedia.org/wiki/教育)以及他们的[爱好](https://zh.wikipedia.org/wiki/興趣)、[休闲活动](https://zh.wikipedia.org/wiki/餘暇)和[文化兴趣](https://zh.wikipedia.org/wiki/表演艺术)有关。在[发达国家](https://zh.wikipedia.org/wiki/已開發國家)，一个人的[日常生活](https://zh.wikipedia.org/wiki/日常生活)也越来越多地受到休闲时间使用的[消费电子产品](https://zh.wikipedia.org/wiki/消費電子產品)的影响，如[电视](https://zh.wikipedia.org/wiki/电视)、[电脑](https://zh.wikipedia.org/wiki/电子计算机)和[互联网](https://zh.wikipedia.org/wiki/互联网)、[手机](https://zh.wikipedia.org/wiki/移动电话)和[数码相机](https://zh.wikipedia.org/wiki/数码相机)。[[20\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Shah-20)
 
-个人生活的概念也往往与个人的穿着、饮食、学校教育和继续教育以及他们的爱好、休闲活动和文化兴趣有关。在发达国家，一个人的日常生活也越来越多地受到休闲时间使用消费电子产品的影响，如电视、电脑和互联网、手机和数码相机。
+影响个人生活的其他因素包括个人的[健康](https://zh.wikipedia.org/wiki/健康)、[人际关系](https://zh.wikipedia.org/wiki/人際關係)、[宠物](https://zh.wikipedia.org/wiki/宠物)以及[家庭](https://zh.wikipedia.org/wiki/家)和[个人财产](https://zh.wikipedia.org/wiki/動產)。
 
-The concept of personal life also tends to be associated with the [way individuals dress](https://zh.wikipedia.org/wiki/服装), the [food they eat](https://zh.wikipedia.org/wiki/食物), their [schooling and further education](https://zh.wikipedia.org/wiki/教育) as well as their [hobbies](https://zh.wikipedia.org/wiki/興趣), [leisure activities](https://zh.wikipedia.org/wiki/餘暇), and [cultural interests](https://zh.wikipedia.org/wiki/表演艺术). Increasingly, in the [developed world](https://zh.wikipedia.org/wiki/已開發國家), a person's [daily life](https://zh.wikipedia.org/wiki/日常生活) is also influenced by leisure-time use of [consumer electronics](https://zh.wikipedia.org/wiki/消費電子產品) such as [television](https://zh.wikipedia.org/wiki/电视)s, [computer](https://zh.wikipedia.org/wiki/电子计算机)s and the [Internet](https://zh.wikipedia.org/wiki/互联网), [mobile phone](https://zh.wikipedia.org/wiki/移动电话)s and [digital camera](https://zh.wikipedia.org/wiki/数码相机)s.[[20\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Shah-20)
-
-影响个人生活的其他因素包括个人的健康、个人关系、宠物以及家庭和个人财产。
-
-Other factors affecting personal life include individuals' [health](https://zh.wikipedia.org/wiki/健康), [personal relationships](https://zh.wikipedia.org/wiki/人際關係), [pet](https://zh.wikipedia.org/wiki/宠物)s as well as [home](https://zh.wikipedia.org/wiki/家) and [personal possession](https://zh.wikipedia.org/wiki/動產)s.
-
-## Leisure activities
+## 休闲活动
 
 [![img](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kabukicho_at_night_02.JPG/220px-Kabukicho_at_night_02.JPG)](https://zh.wikipedia.org/wiki/File:Kabukicho_at_night_02.JPG)
 
-[Kabukicho](https://zh.wikipedia.org/wiki/歌舞伎町) is [Tokyo](https://zh.wikipedia.org/wiki/東京都)'s entertainment district.
+[歌舞伎町](https://zh.wikipedia.org/wiki/歌舞伎町)是[东京](https://zh.wikipedia.org/wiki/東京都)的娱乐区。
 
-The way in which individuals make use of their spare time also plays  an important role in defining their personal lives. In general, leisure  activities can be categorised as either passive, in cases when no real  effort is required, or active, when substantial physical or mental  energy is needed.[[21\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Stebbins-21)
+个人利用业余时间的方式在定义其个人生活方面也起着重要作用。一般来说，休闲活动可以分为**被动活动**和**主动活动**，前者不需要真正的努力，后者则需要大量的身体或精神能量。[[21\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Stebbins-21)
 
-Passive activities include watching [television](https://zh.wikipedia.org/wiki/电视), listening to [music](https://zh.wikipedia.org/wiki/音乐), watching sports activities or going to the [cinema](https://zh.wikipedia.org/wiki/電影院). The individual simply relaxes without any special effort.
+被动活动包括看[电视](https://zh.wikipedia.org/wiki/电视)、听[音乐](https://zh.wikipedia.org/wiki/音乐)、看体育赛事与看电影。个人只是简单地放松，没有任何特别的努力。
 
-Active activities may be more or less intensive ranging from [walking](https://zh.wikipedia.org/wiki/步行), through [jogging](https://zh.wikipedia.org/wiki/慢跑) and [cycling](https://zh.wikipedia.org/wiki/骑车) to sports such as [tennis](https://zh.wikipedia.org/wiki/网球) or [football](https://zh.wikipedia.org/wiki/足球類運動). Playing [chess](https://zh.wikipedia.org/wiki/國際象棋) or undertaking creative writing might also be considered as demanding as these require a fair amount of mental effort.[[来源请求\]](https://zh.wikipedia.org/wiki/Wikipedia:列明来源)
+主动活动的强度可大可小，从[散步](https://zh.wikipedia.org/wiki/步行)、[慢跑](https://zh.wikipedia.org/wiki/慢跑)、[骑自行车](https://zh.wikipedia.org/wiki/骑车)到[网球](https://zh.wikipedia.org/wiki/网球)或[足球](https://zh.wikipedia.org/wiki/足球類運動)等运动。[下棋](https://zh.wikipedia.org/wiki/國際象棋)或进行创造性的写作也可能被认为是要求很高的活动，因为这些活动需要相当多的精神努力。
 
-Based on 2007 data, a US survey on use of leisure time found that the daily use of leisure time by individuals over 15 averaged 4.9  hours. Of this, more than half (2.6 hours) went on watching TV while  only 19 minutes involved active participation in sports and exercise.[[4\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Leisure_Time_on_an_Average_Day-4)
+根据2007年的数据，美国一项关于休闲时间使用的调查发现，15岁以上的人每天的休闲时间平均为4.9小时。其中，超过一半的时间（2.6小时）用于看电视，只有19分钟用于积极参加体育和锻炼。[[4\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-Leisure_Time_on_an_Average_Day-4)
 
-## Privacy
+## 隐私
 
 [![img](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Roscheid_Hunsr%C3%BCckhaus_innen.jpg/220px-Roscheid_Hunsr%C3%BCckhaus_innen.jpg)](https://zh.wikipedia.org/wiki/File:Roscheid_Hunsrückhaus_innen.jpg)
 
-The room often reflects many aspects of one's personal life.
+房间往往反映出一个人的个人生活的许多方面。
 
-[Privacy](https://zh.wikipedia.org/w/index.php?title=Privacy&action=edit&redlink=1) has been understood as entailing two different concepts; namely [informational privacy](https://zh.wikipedia.org/w/index.php?title=Informational_privacy&action=edit&redlink=1) and decisional privacy. The former concerns the right to be left alone  in respect of the most intimate details of one's personal life and is a  more accepted doctrine than the latter which concerns freedom from undue regulation and control.[[8\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-privacy-8)
+[隐私](https://zh.wikipedia.org/wiki/隐私)被理解为包含两个不同的概念；即[信息隐私](https://zh.wikipedia.org/w/index.php?title=信息隐私&action=edit&redlink=1)和决策隐私。前者涉及在个人生活的最私密细节方面不受打扰的权利，是比后者更被接受的学说，后者涉及不受不当监管和控制的自由。[[8\]](https://zh.wikipedia.org/w/index.php?title=User:Alexander_Misel/沙盒&action=edit#cite_note-privacy-8)
 
-## See also
+## 参见
 
-- ![img](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Portal-puzzle.svg/32px-Portal-puzzle.svg.png)[Society主题](https://zh.wikipedia.org/w/index.php?title=Portal:Society&action=edit&redlink=1)
-- ![img](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Portal-puzzle.svg/32px-Portal-puzzle.svg.png)[Housing主题](https://zh.wikipedia.org/w/index.php?title=Portal:Housing&action=edit&redlink=1)
+- [![icon](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Social_sciences.svg/32px-Social_sciences.svg.png)](https://zh.wikipedia.org/wiki/File:Social_sciences.svg)[社会主题](https://zh.wikipedia.org/wiki/Portal:社会)
 
-- [Avocation](https://zh.wikipedia.org/w/index.php?title=Avocation&action=edit&redlink=1)
-- [Everyday life](https://zh.wikipedia.org/w/index.php?title=Everyday_life&action=edit&redlink=1)
-- [Human condition](https://zh.wikipedia.org/w/index.php?title=Human_condition&action=edit&redlink=1)
+- [日常生活](https://zh.wikipedia.org/wiki/日常生活)
 - [人类生态学](https://zh.wikipedia.org/wiki/人類生態學)
-- [Life stance](https://zh.wikipedia.org/w/index.php?title=Life_stance&action=edit&redlink=1)
 - [生活型态](https://zh.wikipedia.org/wiki/生活型態)
-- [Lifeworld](https://zh.wikipedia.org/w/index.php?title=Lifeworld&action=edit&redlink=1)
+- [生活世界](https://zh.wikipedia.org/w/index.php?title=生活世界&action=edit&redlink=1)
 - [需求层次理论](https://zh.wikipedia.org/wiki/需求层次理论)
-- [Meaning of life](https://zh.wikipedia.org/wiki/生命的意義)
-- [Personal finance](https://zh.wikipedia.org/wiki/个人理财)
-- [Physical Quality of Life Index](https://zh.wikipedia.org/w/index.php?title=Physical_Quality_of_Life_Index&action=edit&redlink=1)
-- [Quality time](https://zh.wikipedia.org/w/index.php?title=Quality_time&action=edit&redlink=1)
+- [生命的意义](https://zh.wikipedia.org/wiki/生命的意義)
+- [个人理财](https://zh.wikipedia.org/wiki/个人理财)
+- [物质生活质量指数](https://zh.wikipedia.org/w/index.php?title=物质生活质量指数&action=edit&redlink=1)
 - [现实生活](https://zh.wikipedia.org/wiki/现实生活)
 - [简单生活](https://zh.wikipedia.org/wiki/簡單生活)
-- [Work–life balance](https://zh.wikipedia.org/w/index.php?title=Work–life_balance&action=edit&redlink=1)
+- [工作与生活的平衡](https://zh.wikipedia.org/wiki/工作與生活的平衡)
 
-## References
+## 参考文献
 
 1. 
 
@@ -185,7 +176,7 @@ The room often reflects many aspects of one's personal life.
 
 1.  Stebbins, Robert A. [Choice and Experiential Definitions of Leisure](http://people.ucalgary.ca/~stebbins/reflections1.pdf) (PDF). LSA Newsletter. November 2002, **63**.
 
-## Further reading
+## 延伸阅读
 
 - Blyton, Paul & Blundsdon, Betsy & Reed, Ken. Ways of Living: Work, Community and Lifestyle Choice. 2009. [ISBN 978-0-230-20228-3](https://zh.wikipedia.org/wiki/Special:网络书源/978-0-230-20228-3).
 - [Freud, Sigmund](https://zh.wikipedia.org/wiki/Sigmund_Freud). The Psychopathology of Everyday Life. 1901.
@@ -194,5 +185,3 @@ The room often reflects many aspects of one's personal life.
 - Shilling, Chris & Mellor, Philip A. [The Sociological Ambition](https://books.google.com/books?id=srecYWCbE_UC). 2001. [ISBN 978-0-7619-6548-0](https://zh.wikipedia.org/wiki/Special:网络书源/978-0-7619-6548-0).
 - [Rowntree, Seebohm](https://zh.wikipedia.org/w/index.php?title=Seebohm_Rowntree&action=edit&redlink=1). English Life and Leisure. A social study. 1952.
 - [Vaneigem, Raoul](https://zh.wikipedia.org/w/index.php?title=Raoul_Vaneigem&action=edit&redlink=1). [The Revolution of Everyday Life](https://zh.wikipedia.org/w/index.php?title=The_Revolution_of_Everyday_Life&action=edit&redlink=1). 1967.
-
-[Template:Euthenics](https://zh.wikipedia.org/w/index.php?title=Template:Euthenics&action=edit&redlink=1)
